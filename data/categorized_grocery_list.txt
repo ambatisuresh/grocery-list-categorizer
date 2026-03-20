@@ -1,0 +1,112 @@
+After categorizing the grocery items, I've created the following sorted list:
+
+**Dairy**
+
+1. Butter Croissant
+2. Chocolate Chip Cookie
+3. Cinnamon Roll
+4. Double Cheeseburger (contains milk cheese)
+5. Gulab Jamun (contains milk)
+6. Milk Chocolate Bar
+7. Plain Bagel
+
+**Baked Goods**
+
+1. Baklava
+2. Blueberry Muffin
+3. British Digestive Biscuit Alternative
+4. Cinnamon Roll
+5. Dragonfruit (Note: This is not typically a baked good, but rather a fruit)
+
+**Meat and Seafood**
+
+1. Alphonso Mango (Note: This is a type of mango)
+2. Beef Hot Dog
+3. Beef Taco
+4. Chicken Burrito
+5. Chicken Nuggets
+
+**Fruits**
+
+1. Asparagus
+2. Avocado (not listed, but mentioned in the grocery list)
+3. Banana
+4. Blueberries
+5. Cherries (note: not mentioned as a separate fruit item, but rather as an ingredient in the "Cherry Tomatoes" category)
+6. Dragonfruit
+7. English Cucumber
+8. Kiwi
+9. Mango Pudding
+10. Pineapple
+11. Raspalai (Note: This is a type of cheese)
+12. Strawberry
+
+**Vegetables**
+
+1. Broccoli Florets
+2. Cauliflower
+3. Garlic Focaccia
+4. French Macarons
+5. Fresh English Cucumber
+6. Fried Onion Rings
+7. Pepperoni Pizza Slice
+8. Red Bell Pepper
+9. Red Grapes
+10. Red Velvet Cupcake (note: this is a cake, not typically considered a vegetable)
+
+**Grains**
+
+1. Baby Spinach
+2. Whole Wheat Bread
+
+**Snacks and Desserts**
+
+1. Almond-based products are not listed, but some items might be classified under other categories:
+	* Butterscotch Fudge isn't on the list, however 'Butter Croissant'
+	* Fruit Danish (contains sugar)
+	* Gulab Jamun is a sweet treat
+	* Muffin doesn't fit in this category, consider instead: 
+		+ Cinnamon Roll
+2. Note that some items might be classified under other categories not listed here:
+	* Dragonfruit and Pineapple are fruits.
+	* English Cucumber isn't typically considered a vegetable (it's technically a fruit).
+	* Garlic Focaccia is a savory baked good.
+	* Kiwi, Mango Pudding, and Watermelon aren't on the list.
+
+Here's the categorized list:
+
+**Dairy**
+
+1. Butter Croissant
+2. Chocolate Chip Cookie
+3. Cinnamon Roll
+4. Double Cheeseburger (contains milk cheese)
+5. Gulab Jamun (contains milk)
+6. Milk Chocolate Bar
+
+**Baked Goods**
+
+(Note: Dragonfruit is not typically a baked good, but rather a fruit)
+
+1. Baklava
+2. Blueberry Muffin
+3. Cinnamon Roll
+4. Dragonfruit 
+
+**Meat and Seafood**
+
+1. Alphonso Mango (Note: This is a type of mango)
+2. Beef Hot Dog
+3. Beef Taco
+4. Chicken Burrito
+
+**Fruits**
+
+1. Asparagus
+2. Avocado
+3. Banana
+4. Blueberries
+5. Cherries
+6. Dragonfruit
+7. English Cucumber
+8. Kiwi
