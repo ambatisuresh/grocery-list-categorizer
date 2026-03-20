@@ -35,4 +35,24 @@ The workflow is a simple "Plug-and-Play" experience:
 Install [Ollama](https://ollama.com/) and pull the lightweight Llama 3.2 model:
 ```bash
 ollama pull llama3.2# grocery-list-categorizer
+```
 An AI-powered local categorization engine that transforms unstructured text lists into organized, sorted, and structured inventory reports using Llama 3.2.
+
+### 2. Setup
+Clone this repository and install the Python dependency:
+```bash
+pip install ollama
+```
+
+### 3. Execution
+1. **Prepare your list:** Create a file named grocery_list.txt in the project folder.
+
+2. **Add items:** Enter your grocery items (e.g., Milk, Apples, Bread), listing one per line.
+
+Run the script:
+
+```bash
+python categorizer.py
+```
+
+3. **View results:** Open categorized_grocery_list.txt to see your organized items.
